@@ -1,0 +1,39 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.card {
+  width: 200px;
+  border: 2px solid red;
+  border-radius: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: grey;
+  height: 200px;
+  margin: 50px auto;
+}
+.container {
+  padding: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 10px;
+  max-width: 1200px;
+}
+#btn {
+  margin-left: 30px;
+  padding: 10px;
+  border: none;
+  background-color: green;
+  border-radius: 10px;
+}
+
+#inp {
+  width: 200px;
+  height: 40px;
+  border: 2px solid red;
+  border-radius: 10px;
+  background-color: wheat;
+}
